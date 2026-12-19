@@ -59,15 +59,8 @@ h3{margin:0;font-weight:400;font-size:22px;letter-spacing:-.01em}
 .hero-img{width:100%;max-width:440px;justify-self:end}
 .visit-img{max-width:420px}
 .hero3d{padding:24px 0 112px}
-.stage{position:relative;height:clamp(300px,38vw,500px);display:flex;align-items:center;justify-content:center;cursor:grab;user-select:none;-webkit-user-select:none}
-.stage.is-grabbing{cursor:grabbing}
-.spin{overflow:hidden;touch-action:pan-y}
-.spin .view{--flip:1;position:absolute;inset:0;margin:auto;width:100%;max-width:880px;height:92%;object-fit:contain;mix-blend-mode:multiply;opacity:0;transform:scaleX(calc(var(--flip)*.78));transition:opacity .9s ease,transform 1.1s cubic-bezier(.45,0,.2,1);pointer-events:none}
-.spin .view.mirror{--flip:-1}
-.spin .view.is-on{opacity:1;transform:scaleX(var(--flip))}
-.stage-hint{position:absolute;left:0;right:0;bottom:4px;margin:0 auto;text-align:center;font-size:13px;color:var(--muted)}
-@media (prefers-reduced-motion:no-preference){.spin{animation:float 6s ease-in-out infinite}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.stage{position:relative;height:clamp(300px,38vw,500px);display:flex;align-items:center;justify-content:center}
+.stage .view{width:100%;max-width:880px;height:92%;object-fit:contain;mix-blend-mode:multiply}
 .hero-copy{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:32px 72px;align-items:end;margin-top:32px}
 .row-between{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 24px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:56px 40px}
