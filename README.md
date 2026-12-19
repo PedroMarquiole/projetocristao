@@ -1,6 +1,6 @@
 # Loop Ótica — site institucional
 
-Site estático (HTML e CSS puros, sem build) da Loop Ótica, em Itabira, MG.
+Site estático (HTML e CSS puros, sem build; estilos em `site.css`) da Loop Ótica, em Itabira, MG.
 
 | Página | Arquivo |
 |---|---|
