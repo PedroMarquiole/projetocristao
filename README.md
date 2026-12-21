@@ -9,7 +9,7 @@ Site estático (HTML e CSS puros, sem build; estilos em `site.css`) da Loop Óti
 | Marcas | `marcas.html` |
 | Contato | `contato.html` |
 
-As fotos em `img/` são provisórias (recortes do Instagram) e devem ser trocadas pelos originais.
+As fotos `img/sol_*.jpg` são da loja. Ainda são recortes do Instagram, provisórios: `grau_prateleiras.jpg`, `post_prateleiras.jpg` e `fachada.jpg`.
 
 Publicado na Vercel: cada `git push` na branch principal atualiza o site.
 
